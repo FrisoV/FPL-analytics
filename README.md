@@ -1,16 +1,15 @@
 # FPL-analytics
 
 A lightweight foundation for an FPL analytics tool focused on:
-- Stats aggregation similar to nextxi.app
+- Stats aggregation
 - xPoints projection
-- Transfer suggestions similar to fantasyfootballhub.co.uk
+- Transfer suggestions
 
 ## What is included
 
 - `fpl_analytics/data_sources.py`: API client scaffolding for:
   - FPL API endpoints used in the public Postman collection
   - Fotmob player stats endpoint
-  - SofaScore player stats endpoint
 - `fpl_analytics/predictor.py`:
   - `compute_xpoints(...)` for position-aware xPoints projection
   - `suggest_transfers(...)` for budget- and position-valid transfer suggestions
